@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vehicle routes and types for autonomous, connected, and emergency vehicles -->
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Vehicle Types -->
+    <vType id="standard_car" accel="2.6" decel="4.5" sigma="0.5" length="4.8" maxSpeed="13.89" color="0.7,0.7,0.7"/>
+    <vType id="connected_car" accel="2.8" decel="4.5" sigma="0.2" length="4.8" maxSpeed="13.89" color="0.2,0.6,1.0"/>
+    <vType id="autonomous_car" accel="3.0" decel="5.0" sigma="0.0" length="4.8" maxSpeed="13.89" color="0.2,0.9,0.4"/>
+    <vType id="emergency_vehicle" accel="3.5" decel="5.5" sigma="0.0" length="6.5" maxSpeed="18.0" color="1.0,0.1,0.1" guiShape="emergency"/>
+
+    <!-- Flows across intersection -->
+    <flow id="flow_north" type="standard_car" begin="0" end="3600" probability="0.3"/>
+    <flow id="flow_north_av" type="autonomous_car" begin="0" end="3600" probability="0.2"/>
+    <flow id="flow_south" type="connected_car" begin="0" end="3600" probability="0.25"/>
+    <flow id="flow_east" type="standard_car" begin="0" end="3600" probability="0.15"/>
+    <flow id="flow_west" type="standard_car" begin="0" end="3600" probability="0.10"/>
+</routes>

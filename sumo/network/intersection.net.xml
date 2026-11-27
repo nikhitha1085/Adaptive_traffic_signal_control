@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 4-way Urban Intersection Network Definition for Adaptive Traffic Signal System -->
+<net version="1.16" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+    <location netOffset="200.00,200.00" convBoundary="0.00,0.00,400.00,400.00" origBoundary="-1000.00,-1000.00,1000.00,1000.00" projParameter="!"/>
+
+    <!-- Junction: 4-Way Traffic Signal Controlled -->
+    <junction id="J_CENTER" type="traffic_light" x="200.00" y="200.00" incLanes="n2c_0 n2c_1 n2c_2 s2c_0 s2c_1 s2c_2 e2c_0 e2c_1 e2c_2 w2c_0 w2c_1 w2c_2" intLanes="" shape="190.40,215.20 209.60,215.20 215.20,209.60 215.20,190.40 209.60,184.80 190.40,184.80 184.80,190.40 184.80,209.60"/>
+    <junction id="J_NORTH" type="priority" x="200.00" y="400.00" incLanes="c2n_0 c2n_1" intLanes="" shape="209.60,400.00 190.40,400.00"/>
+    <junction id="J_SOUTH" type="priority" x="200.00" y="0.00" incLanes="c2s_0 c2s_1" intLanes="" shape="190.40,0.00 209.60,0.00"/>
+    <junction id="J_EAST" type="priority" x="400.00" y="200.00" incLanes="c2e_0 c2e_1" intLanes="" shape="400.00,190.40 400.00,209.60"/>
+    <junction id="J_WEST" type="priority" x="0.00" y="200.00" incLanes="c2w_0 c2w_1" intLanes="" shape="0.00,209.60 0.00,190.40"/>
+
+    <!-- Traffic Light Logic with Dynamic Phases -->
+    <tlLogic id="J_CENTER" type="static" programID="0" offset="0">
+        <phase duration="35" state="GGgrrrGGgrrr"/>
+        <phase duration="5"  state="yyyrrryyyrrr"/>
+        <phase duration="35" state="rrrGGgrrrGGg"/>
+        <phase duration="5"  state="rrryyyrrryyy"/>
+    </tlLogic>
+</net>

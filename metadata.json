@@ -1,0 +1,6 @@
+{
+  "name": "Adaptive Traffic Signal & V2I Control Center",
+  "description": "Intelligent traffic management platform with dynamic AI signal optimization, V2I communication for autonomous vehicles, and comparative performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
